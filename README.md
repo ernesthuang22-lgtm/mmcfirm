@@ -9,6 +9,8 @@
 - `xiaomi_cloud.py`：小米云端扫码/密码登录、RC4 加解密与签名、设备列表聚合（含蓝牙子设备）、OTA 接口探测与固件下载校验
 - `main.py`：命令行入口（富文本表格、高亮目标设备、美化打印原始 JSON、自动保存响应）
 - `docs/mho-c303-ota-and-suota-analysis.md`：MHO-C303 实测接口结论、`chameleon_pp.img` SUOTA 分析与 `BWR420_V1103.img` 对比记录（脱敏版）
+- `docs/session-log-and-reasoning.md`：完整会话记录、设计思想、踩坑细节、原因分析（区分事实与假设）及后续待办
+- `AGENTS.md`：面向 AI Agent 与协作者的仓库速览、已验证事实与安全规则
 - `requirements.txt`：Python 依赖
 - `.gitignore`：忽略 `.env`、`session.json`、二维码图片、`firmware/`、`responses/` 等敏感或临时文件
 
