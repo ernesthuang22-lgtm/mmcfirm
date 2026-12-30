@@ -1,0 +1,30 @@
+# Credentials & local session (NEVER commit)
+.env
+.env.*
+session.json
+*.session.json
+
+# QR login / captcha images
+login_qr*.png
+captcha*.jpg
+captcha*.png
+*.png
+*.jpg
+
+# Downloaded firmware & raw probe dumps
+firmware/
+responses/
+
+# Python virtual environment & cache
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
